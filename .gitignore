@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Cache de scraping
+cache/
+*.sqlite
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
