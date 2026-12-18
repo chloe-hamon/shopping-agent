@@ -20,5 +20,5 @@ uv run streamlit run app.py
 - `data/fixtures/` : données mockées pour le développement
 
 ## Équipe
-- Personne A : Data & Web
-- Personne B : Agent & Produit
+- Chloé : Data & Web
+- Nina : Agent & Produit
